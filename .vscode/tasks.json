@@ -13,8 +13,7 @@
             },
             "isBackground": true,
             "runOptions": {
-                "runOn": "folderOpen",
-                "instanceLimit": 1
+                "runOn": "folderOpen"
             },
             "presentation": {
                 "reveal": "never",
@@ -25,7 +24,9 @@
             "problemMatcher": {
                 "owner": "auto-push",
                 "pattern": {
-                    "regexp": "^$"
+                    "regexp": "^(?!)$",
+                    "file": 1,
+                    "message": 0
                 },
                 "background": {
                     "activeOnStart": true,
